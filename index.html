@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Making Navbar and Hero</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black">
+
+  <nav class="sticky top-0 z-50 -mb-20 border-b border-white/10 bg-black/10 backdrop-blur">
+    <div class="flex items-center justify-between px-8 py-4">
+
+      <img src="img/logoipsum-424.svg" class="h-8">
+
+      <div class="flex items-center gap-8">
+
+        <div class="flex gap-6 text-gray-200">
+          <p class="text-sm font-medium cursor-pointer hover:opacity-70">Home</p>
+          <p class="text-sm font-medium cursor-pointer hover:opacity-70">About</p>
+          <p class="text-sm font-medium cursor-pointer hover:opacity-70">Contact</p>
+        </div>
+
+        <button class="px-5 py-2 text-sm font-medium text-black bg-red-500 rounded-xl hover:bg-red-700">
+          Login
+        </button>
+
+      </div>
+    </div>
+  </nav>
+
+  <!--HERO SECTION-->
+  <section class="relative flex items-center min-h-screen px-6 bg-center bg-cover"
+    style="background-image: url('img/ramon-salinero-vEE00Hx5d0Q-unsplash.jpg');">
+
+    <div class="absolute inset-0 pointer-events-none bg-black/50"></div>
+    <div class="absolute z-0 rounded-full pointer-events-none top-32 w-96 h-80 bg-red-500/20 blur-3xl left-10"></div>
+
+    <div class="relative z-10 grid items-center w-full max-w-6xl mx-auto gap-x-16 md:grid-cols-2 text-slate-100">
+
+      <div>
+        <h1 class="text-4xl font-bold leading-tight md:text-6xl">
+          Build <span class="text-red-500">Strong</span> Connections That Drive Real Results
+        </h1>
+
+        <p class="max-w-lg mt-6 text-gray-300">
+          Strong connection, Strong Result.
+        </p>
+
+        <button class="px-8 py-3 mt-8 text-sm font-medium text-black bg-red-500 rounded-xl hover:bg-red-700">
+          Let's Begin
+        </button>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+
+</html>
